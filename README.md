@@ -4,9 +4,9 @@ Office, scheduling, operations, training and client-service opportunities in Tor
 
 **[Open the job website](https://aremuc.github.io/do-tracker/)** · [Plain job list](docs/ALL_JOBS.md) · [Fallbacks](docs/FALLBACK.md) · [Source health](docs/SOURCES.md) · [Maintenance](docs/MAINTENANCE.md)
 
-**864 active leads · 151 posting pages checked · views generated 2026-12-13T00:17:09-05:00**
+**865 active leads · 148 posting pages checked · views generated 2026-12-13T23:27:41-05:00**
 
-Latest discovery evidence: **2026-12-13T00:17:09-05:00**. Rendering a page does not fetch new jobs.
+Latest discovery evidence: **2026-12-13T23:27:41-05:00**. Rendering a page does not fetch new jobs.
 
 ## Search preferences
 
@@ -27,7 +27,7 @@ Latest discovery evidence: **2026-12-13T00:17:09-05:00**. Rendering a page does 
 | Bilingual Member Services Specialist (French required) — Bilingual Source | Toronto, Ontario, Canada | CAD 60,000.00–65,000.00 / yearly | Hybrid advertised | Advertised — confirm coverage | 2026-12-05 · 8d | Posting verified · Priority | <a href="https://www.linkedin.com/jobs/view/4498923545"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Bilingual Customer Service Specialist — Toyota Canada | Scarborough, ON, Canada | CAD 56,778.00–70,972.00 / yearly | Hybrid advertised | Advertised — confirm coverage | 2026-12-02 · 11d | Posting verified · Priority | <a href="https://toyota.wd503.myworkdayjobs.com/en-US/Toyota_CA/job/Toyota-Credit-Canada-Inc---Head-Office/Bilingual-Customer-Service-Specialist_10340013"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | People &amp; Culture Receptionist — Paladin Security Group Ltd | Etobicoke, Ontario, Canada | CAD 45,000.00–52,000.00 / yearly | In-person advertised | Advertised — confirm coverage | 2026-11-16 · 27d | Stale — recheck · Priority | <a href="https://www.linkedin.com/jobs/view/4490923771"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
-| Administrative Assistant — Cozen O&#x27;Connor | Toronto, Ontario, Canada | Not disclosed / not extracted | Hybrid advertised | Advertised — confirm coverage | 2026-11-11 · 32d | Stale — recheck · Priority | <a href="https://www.linkedin.com/jobs/view/4488197038"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
+| Administrative Assistant — Cozen O&#x27;Connor | Toronto, Ontario, Canada | Not disclosed / not extracted | Hybrid advertised | Advertised — confirm coverage | 2026-11-11 · 32d | Posting verified · Priority | <a href="https://www.linkedin.com/jobs/view/4488197038"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Receptionist — Altis | Toronto, Ontario, Canada | CAD 70,000.00–75,000.00 / yearly | In-person advertised | Advertised — confirm coverage | 2026-11-06 · 37d | Stale — recheck · Priority | <a href="https://www.linkedin.com/jobs/view/4487327131"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Receptionist — The York School | Toronto, Ontario, Canada | CAD 48,000.00–52,000.00 / yearly | In-person advertised | Advertised — confirm coverage | 2026-11-03 · 40d | Stale — recheck · Priority | <a href="https://www.linkedin.com/jobs/view/4482036619"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
 | Bilingual Manager, Claims Contact Centre — Securian Canada | Toronto, ON, Canada | CAD 65,000.00–95,000.00 / yearly | Hybrid advertised | Advertised — confirm coverage | 2026-10-22 · 52d | Stale — recheck · Priority | <a href="https://securiancanada.pinpointhq.com/postings/fc973a10-9a53-42f9-95a1-3f562fe2e2cd"><img src="https://img.shields.io/badge/Apply-blue?style=for-the-badge" alt="Apply"></a> |
