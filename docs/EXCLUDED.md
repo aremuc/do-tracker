@@ -1,6 +1,6 @@
 # Excluded
 
-[Home](../README.md) · Views generated 2026-12-16T01:39:46-05:00
+[Home](../README.md) · Views generated 2026-12-16T16:51:25-05:00
 
 | Role / employer | Location | Pay | Workplace | Benefits | Posted · age | Status | Apply |
 |---|---|---|---|---|---|---|---|
