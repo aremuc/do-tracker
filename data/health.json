@@ -1,43 +1,45 @@
 [
   {
     "source": "JobSpy: bilingual client services / Toronto, ON",
-    "status": "ok",
-    "count": 40,
-    "errors": {},
+    "status": "degraded",
+    "count": 30,
+    "errors": {
+      "linkedin": "response status code 429 (blocked: use a proxy)"
+    },
     "warnings": {},
-    "seconds": 12.4,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 12.2,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: staff scheduler / Toronto, ON",
     "status": "degraded",
-    "count": 4,
+    "count": 7,
     "errors": {
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
     "seconds": 0.2,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: workforce coordinator / Toronto, ON",
-    "status": "ok",
-    "count": 40,
-    "errors": {},
-    "warnings": {},
-    "seconds": 7.7,
-    "checked_at": "2026-12-18T13:13:09-05:00"
-  },
-  {
-    "source": "JobSpy: operations coordinator / Toronto, ON",
     "status": "degraded",
-    "count": 20,
+    "count": 30,
     "errors": {
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 0.6,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 8.3,
+    "checked_at": "2026-12-19T12:43:04-05:00"
+  },
+  {
+    "source": "JobSpy: operations coordinator / Toronto, ON",
+    "status": "ok",
+    "count": 40,
+    "errors": {},
+    "warnings": {},
+    "seconds": 16.8,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: training coordinator / Toronto, ON",
@@ -45,39 +47,37 @@
     "count": 26,
     "errors": {},
     "warnings": {},
-    "seconds": 15.0,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 11.5,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: bilingual administrative assistant / Toronto, ON",
-    "status": "ok",
-    "count": 29,
-    "errors": {},
+    "status": "degraded",
+    "count": 19,
+    "errors": {
+      "linkedin": "response status code 429 (blocked: use a proxy)"
+    },
     "warnings": {},
-    "seconds": 16.4,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 9.9,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: office coordinator / Toronto, ON",
-    "status": "degraded",
-    "count": 20,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
+    "status": "ok",
+    "count": 40,
+    "errors": {},
     "warnings": {},
-    "seconds": 0.3,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 10.6,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: bilingual customer service / Toronto, ON",
-    "status": "degraded",
-    "count": 30,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
+    "status": "ok",
+    "count": 40,
+    "errors": {},
     "warnings": {},
-    "seconds": 5.8,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 9.4,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: client service coordinator / Toronto, ON",
@@ -87,17 +87,19 @@
       "linkedin": "response status code 429 (blocked: use a proxy)"
     },
     "warnings": {},
-    "seconds": 0.5,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 0.6,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: banking customer service / Toronto, ON",
-    "status": "ok",
-    "count": 40,
-    "errors": {},
+    "status": "degraded",
+    "count": 30,
+    "errors": {
+      "linkedin": "response status code 429 (blocked: use a proxy)"
+    },
     "warnings": {},
-    "seconds": 12.0,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 9.8,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: bilingual insurance customer service / Toronto, ON",
@@ -105,30 +107,28 @@
     "count": 40,
     "errors": {},
     "warnings": {},
-    "seconds": 11.6,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 11.4,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "JobSpy: corporate receptionist / Toronto, ON",
-    "status": "degraded",
-    "count": 2,
-    "errors": {
-      "linkedin": "response status code 429 (blocked: use a proxy)"
-    },
+    "status": "ok",
+    "count": 22,
+    "errors": {},
     "warnings": {},
-    "seconds": 0.2,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "seconds": 12.8,
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "University of Toronto",
     "status": "ok",
     "count": 6,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "checked_at": "2026-12-19T12:43:04-05:00"
   },
   {
     "source": "City of Toronto",
     "status": "ok",
     "count": 0,
-    "checked_at": "2026-12-18T13:13:09-05:00"
+    "checked_at": "2026-12-19T12:43:04-05:00"
   }
 ]
