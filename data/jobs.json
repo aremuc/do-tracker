@@ -72,7 +72,7 @@
     "posted_date": "2026-12-26",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-24T16:03:57-04:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -120,7 +120,7 @@
     "status": "Closed",
     "last_verified": "2026-11-01T13:27:57-05:00",
     "verification_note": "Posting URL returned 404",
-    "last_checked": "2026-12-02T06:52:51-05:00",
+    "last_checked": "2026-12-27T13:31:22-05:00",
     "missing_since": "2026-12-02"
   },
   {
@@ -8841,20 +8841,23 @@
   {
     "category": "Scheduling and workforce",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Health/dental benefits require confirmation",
+      "Check required licences/certifications and whether training is provided",
+      "Review experience/supervisory requirements carefully",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Check mandatory versus optional weekends, evenings, shifts and overtime",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
-    "benefits": "Not stated / not extracted",
+    "evidence": "Full Time Bachelor’s degree in engineering, construction management, or other associated degree; relevant work experience in lieu of degree considered 7+ years of relevant experience At least 3-5 years of experience in AWP Previous Nuclear or Large Industrial project experience Work overtime and weekends as required.",
+    "benefits": "Advertised — confirm coverage",
     "workplace": "Not stated / not extracted",
-    "schedule": "Not stated / not extracted",
+    "schedule": "Weekend/shift signal — review",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 4,
     "annual_base_min": null,
     "match_reason": "Title matches scheduling and workforce; advertised preferences are signals, not a qualification assessment",
     "id": "2ac5fab51b6577ac",
@@ -8865,10 +8868,10 @@
     "urls": [
       "https://www.linkedin.com/jobs/view/4481929602"
     ],
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-27",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-24T16:12:42-04:00",
-    "last_seen": "2026-12-12T01:37:42-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -14522,7 +14525,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-29T16:22:35-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-25T14:22:41-05:00",
@@ -14774,7 +14777,7 @@
     "last_verified": "2026-11-12T15:56:55-05:00",
     "deadline": "2026-11-30",
     "employer_posted_date": "2026-10-29",
-    "verification_note": "Could not confirm a matching live posting and application route",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
   {
@@ -14814,7 +14817,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -14854,7 +14857,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 302",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -14895,7 +14898,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='careers-attainfinance.icims.com', port=443): Max retries exceeded with url: /jobs/10326/job?iis=Job+Board&iisn=Ind",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -14934,7 +14937,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -14972,7 +14975,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-12T15:56:55-05:00",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
@@ -15054,7 +15057,7 @@
     "sources": [
       "City of Toronto"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-29T15:01:44-04:00",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
@@ -15095,7 +15098,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-30T14:41:00-04:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-26T13:13:18-05:00",
@@ -15220,7 +15223,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-30T14:41:00-04:00",
     "deadline": null,
     "employer_posted_date": "2026-10-29",
@@ -15263,7 +15266,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='canada-english-avisonyoung.icims.com', port=443): Max retries exceeded with url: /jobs/5973/job?iis=Job+Board&iisn",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -15344,7 +15347,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -15382,9 +15385,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "HTTP 401",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -15460,9 +15463,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Unverified",
+    "verification_note": "HTTP 403",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -15502,9 +15505,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -15540,10 +15543,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -15583,9 +15586,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Unverified",
+    "verification_note": "HTTP 403",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -15665,12 +15668,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-11-30T22:59:04-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-27T13:31:22-05:00",
     "deadline": null,
     "employer_posted_date": "2026-10-30",
     "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -15709,12 +15712,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-11-13T15:32:13-05:00",
     "deadline": null,
     "employer_posted_date": "2026-10-30",
     "verification_note": "Posting URL returned 410",
-    "last_checked": "2026-11-30T22:59:04-05:00",
+    "last_checked": "2026-12-27T13:31:22-05:00",
     "missing_since": "2026-11-30"
   },
   {
@@ -15756,9 +15759,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -15795,9 +15798,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Unverified",
+    "verification_note": "HTTP 403",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -15838,12 +15841,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-10-30T14:41:00-04:00",
     "deadline": "2027-10-29",
     "employer_posted_date": "2026-10-29",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -15881,10 +15884,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-11-30T22:59:04-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-27T13:31:22-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -15923,10 +15926,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-11-13T15:32:13-05:00",
     "verification_note": "Posting URL returned 404",
-    "last_checked": "2026-11-30T22:59:04-05:00",
+    "last_checked": "2026-12-27T13:31:22-05:00",
     "missing_since": "2026-11-30"
   },
   {
@@ -15965,12 +15968,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-10-30T14:41:00-04:00",
     "deadline": null,
     "employer_posted_date": "2026-10-29",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -16009,10 +16012,11 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Administration",
@@ -16050,7 +16054,7 @@
     "status": "Closed",
     "last_verified": "2026-10-30T14:41:00-04:00",
     "verification_note": "Posting URL returned 404",
-    "last_checked": "2026-11-30T22:59:04-05:00",
+    "last_checked": "2026-12-27T13:31:22-05:00",
     "missing_since": "2026-11-30"
   },
   {
@@ -16092,8 +16096,8 @@
     "last_verified": "2026-10-30T14:41:00-04:00",
     "deadline": "2026-11-10",
     "employer_posted_date": "2026-10-29",
-    "verification_note": "Previously observed employer deadline has passed",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Personal-",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -21859,9 +21863,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -22967,21 +22971,22 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
       "French/bilingual signal: confirm spoken and written proficiency requirements",
+      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "French Bilingual Customer Experience Specialist Resolve issues with empathy, turning challenges into positive experiences. Share insights and recurring patterns to help improve the experience. Specialist Tracks: Category Expert (Home, Jewelry, Health/Wellness) Compensation & Benefits $26 CAD per hour with tenure based increases",
     "benefits": "Not stated / not extracted",
-    "workplace": "Not stated / not extracted",
+    "workplace": "In-person advertised",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": true,
-    "preference_score": 1,
+    "preference_score": 4,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "429d29f40aec8512",
@@ -22995,7 +23000,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-10T15:30:02-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -24958,7 +24963,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-12T15:56:55-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-26T13:13:18-05:00",
@@ -24998,7 +25003,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-12T15:56:55-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-26T13:13:18-05:00",
@@ -25040,7 +25045,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -25079,7 +25084,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -25118,7 +25123,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-12T15:56:55-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-26T13:13:18-05:00",
@@ -25158,7 +25163,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-29T16:22:35-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-26T13:13:18-05:00",
@@ -25198,7 +25203,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -25240,7 +25245,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -25278,7 +25283,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -25316,7 +25321,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-12T15:56:55-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4489255842 (Caused by ResponseError('too m",
     "last_checked": "2026-12-26T13:13:18-05:00"
@@ -25396,7 +25401,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -25437,7 +25442,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='careers-attainfinance.icims.com', port=443): Max retries exceeded with url: /jobs/10395/job?iis=Job+Board&iisn=Ind",
     "last_checked": "2026-12-26T13:13:18-05:00",
     "missing_since": "2026-11-29"
@@ -25640,7 +25645,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-29T16:22:35-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-26T13:13:18-05:00",
@@ -25680,10 +25685,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-11-30T22:59:04-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-27T13:31:22-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -25721,10 +25726,11 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-13T15:32:13-05:00",
-    "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Administration",
@@ -25766,7 +25772,7 @@
     "status": "Closed",
     "last_verified": "2026-11-13T15:32:13-05:00",
     "verification_note": "Explicit closure message on posting page",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -25804,10 +25810,11 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Administration",
@@ -25844,10 +25851,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-11-13T15:32:13-05:00",
     "verification_note": "Posting URL returned 404",
-    "last_checked": "2026-11-30T22:59:04-05:00",
+    "last_checked": "2026-12-27T13:31:22-05:00",
     "missing_since": "2026-11-30"
   },
   {
@@ -25924,9 +25931,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Unverified",
+    "verification_note": "HTTP 403",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -25962,10 +25969,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -26364,10 +26371,10 @@
     "urls": [
       "https://www.linkedin.com/jobs/view/4491040204"
     ],
-    "posted_date": "2026-12-05",
+    "posted_date": "2026-12-27",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-14T13:46:22-05:00",
-    "last_seen": "2026-12-12T01:37:42-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -27986,7 +27993,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-17T16:49:26-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4490177097 (Caused by ResponseError('too m",
     "last_checked": "2026-12-09T23:19:00-05:00"
@@ -29001,21 +29008,23 @@
   {
     "category": "Scheduling and workforce",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
       "Review experience/supervisory requirements carefully",
-      "Health/dental benefits require confirmation",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Check mandatory versus optional weekends, evenings, shifts and overtime",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
-    "benefits": "Not stated / not extracted",
+    "evidence": "Our team advises and guides organizations through complex HR and workforce transformation initiatives, enabling them to modernize service delivery, enhance employee experiences, optimize business processes, and maximize the value of their Human Capital Management (HCM) technology investments. Support the design and execution of HR transformation roadmaps aligned to client business objectives, workforce priorities, and employee experience goals. 5+ years of hands-on UKG Pro WFM implementation and configuration experience within complex, including unionized, environments. Experience leading requirements and design workshops and translating complex requirements into scalable UKG Pro WFM solutions. Experience",
+    "benefits": "Advertised — confirm coverage",
     "workplace": "Not stated / not extracted",
-    "schedule": "Not stated / not extracted",
+    "schedule": "Weekend/shift signal — review",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 4,
     "annual_base_min": null,
     "match_reason": "Title matches scheduling and workforce; advertised preferences are signals, not a qualification assessment",
     "id": "52777095c7e63949",
@@ -29026,10 +29035,10 @@
     "urls": [
       "https://www.linkedin.com/jobs/view/4488937891"
     ],
-    "posted_date": "2026-11-13",
+    "posted_date": "2026-12-26",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-19T16:40:52-05:00",
-    "last_seen": "2026-11-19T16:40:52-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -29518,20 +29527,22 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Health/dental benefits require confirmation",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Check mandatory versus optional weekends, evenings, shifts and overtime",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
-    "benefits": "Not stated / not extracted",
-    "workplace": "Not stated / not extracted",
-    "schedule": "Not stated / not extracted",
+    "evidence": "Health and wellness resources and programs, including $5,000 in mental health practitioner coverage. $5,000 in tuition subsidies for job-related courses, every year. A hybrid environment, with at least three days in the office built for working together. We welcome applicants from banking, brokerage, fintech, and other client service environments, as well as those with direct crypto industry experience. Build on a foundation of crypto familiarity to become a knowledgeable resource on digital assets, derivatives, and blockchain operations through training, documentation, and hands-on experience. Report recurring client issues such as platform",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Hybrid advertised",
+    "schedule": "Weekend/shift signal — review",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 7,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "e68031557a3e8dbf",
@@ -29542,10 +29553,10 @@
     "urls": [
       "https://www.linkedin.com/jobs/view/4489859210"
     ],
-    "posted_date": "2026-11-14",
+    "posted_date": "2026-12-27",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-19T16:40:52-05:00",
-    "last_seen": "2026-11-19T16:40:52-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -34002,7 +34013,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-27T17:07:38-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -34370,7 +34381,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-29T16:22:35-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4495334801 (Caused by ResponseError('too m",
     "last_checked": "2026-12-26T13:13:18-05:00"
@@ -34411,9 +34422,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -34452,12 +34463,13 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
     "deadline": null,
     "employer_posted_date": "2026-11-30",
-    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Scheduling and workforce",
@@ -34493,10 +34505,11 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Administration",
@@ -34533,9 +34546,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4495974721 (Caused by ResponseError('too m",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Unverified",
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Operations and training",
@@ -34574,10 +34588,10 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -34613,9 +34627,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4496256237 (Caused by ResponseError('too m",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Unverified",
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Administration",
@@ -34651,9 +34666,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4495979462 (Caused by ResponseError('too m",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "status": "Posting verified",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "last_verified": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -34689,10 +34705,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4494214876 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Client services",
@@ -34729,10 +34745,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4496244510 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -34768,7 +34784,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-26T13:13:18-05:00"
   },
@@ -34807,10 +34823,10 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-11-30T22:59:04-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-27T13:31:22-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -34846,9 +34862,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "HTTP 401",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Operations and training",
@@ -34880,14 +34896,14 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-30T22:59:04-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-11-30T22:59:04-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-27T13:31:22-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -34925,10 +34941,10 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -34965,12 +34981,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
     "deadline": "2026-12-30",
     "employer_posted_date": "2026-11-30",
-    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Personal-",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -35007,9 +35023,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "HTTP 401",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "last_checked": "2026-12-27T13:31:22-05:00"
   },
   {
     "category": "Administration",
@@ -35045,10 +35061,11 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-30T22:59:04-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-11-30T22:59:04-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-27T13:31:22-05:00",
+    "missing_since": "2026-12-27"
   },
   {
     "category": "Client services",
@@ -35300,19 +35317,17 @@
     "employment": "Temporary / contract / part-time — review",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
-      "Check mandatory versus optional weekends, evenings, shifts and overtime",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Experience in coordinating conference logistics, learning program deployment or project management. EY reports salary ranges in accordance with applicable provincial pay transparency legislation. Individual salaries within the anticipated salary ranges noted below are determined through a wide variety of factors including but not limited to internal equity, education, relevant experience, knowledge, and applicable skill sets. Toronto: $ 54,000 to $ 81,000 Our diverse experiences, abilities, backgrounds, and perspectives make our people unique and help guide us. At EY, we use artificial intelligence (AI) tools as one element of our recruitment",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "In-person advertised",
-    "schedule": "Weekend/shift signal — review",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 2,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
     "id": "6dc9a765bbf5a776",
@@ -35326,7 +35341,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-02T06:52:51-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -35446,7 +35461,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-02T06:52:51-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-02T06:52:51-05:00"
@@ -37313,21 +37328,22 @@
   },
   {
     "category": "Scheduling and workforce",
-    "tier": "Review",
-    "employment": "Not established",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / part-time — review",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "Hybrid Work with HR Operations, Total Rewards, Legal and Health & Safety to share initial draft of local HR policies that follow Kinross's global standards, adapted to local law and conditions. Mining, oil and gas, or heavy industrial experience is strongly preferred Hands-on experience setting up HR for a new site or a large ramp-up, such as policies, processes, hiring curves or HR team design The base salary range for this role is $100,000 to $120,000 CAD plus a target Short-Term Incentive bonus of 20% and group benefit coverage. The",
     "benefits": "Not stated / not extracted",
-    "workplace": "Not stated / not extracted",
+    "workplace": "Hybrid advertised",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 3,
     "annual_base_min": null,
     "match_reason": "Title matches scheduling and workforce; advertised preferences are signals, not a qualification assessment",
     "id": "fc64e6f52f3df950",
@@ -37341,7 +37357,7 @@
     "posted_date": "2026-12-25",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-04T16:31:21-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -37623,7 +37639,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-04T16:31:21-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-04T16:31:21-05:00"
@@ -38500,7 +38516,7 @@
     "posted_date": "2026-12-25",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-05T16:21:11-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -38782,7 +38798,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4497791913 (Caused by ResponseError('too m",
     "last_checked": "2026-12-06T16:22:29-05:00"
   },
@@ -39849,7 +39865,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-08T19:10:48-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-08T19:10:48-05:00"
@@ -40161,7 +40177,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-08T19:10:48-05:00"
   },
@@ -40827,7 +40843,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4496852598 (Caused by ResponseError('too m",
     "last_checked": "2026-12-09T23:19:00-05:00"
   },
@@ -40944,7 +40960,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
     "last_checked": "2026-12-09T23:19:00-05:00"
   },
@@ -42146,7 +42162,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-12T01:37:42-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-12T01:37:42-05:00"
@@ -42658,7 +42674,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-13T00:17:09-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-13T00:17:09-05:00"
@@ -44285,7 +44301,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T01:39:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -44600,7 +44616,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T16:51:25-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -44959,7 +44975,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T16:51:25-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -45000,7 +45016,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T16:51:25-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -45758,7 +45774,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-18T13:13:09-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -46799,7 +46815,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -46839,7 +46855,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -46920,7 +46936,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47000,7 +47016,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47042,7 +47058,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47082,7 +47098,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47163,7 +47179,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47205,7 +47221,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47285,7 +47301,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47297,21 +47313,22 @@
   {
     "category": "Administration",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Health/dental benefits require confirmation",
-      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+      "French/bilingual signal: confirm spoken and written proficiency requirements",
+      "Check required licences/certifications and whether training is provided",
+      "Health/dental benefits require confirmation"
     ],
-    "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "salary": "CAD 55,000.00–65,000.00 / yearly",
+    "evidence": "Your experience and skills: Minimum of 3 years of experience in a similar office services, facilities, or administrative role Strong experience with the MS suite of products including Word, Excel, Outlook Office 365 experience with teams preferred This role is onsite in our Aviso office from 8:30 am - 4:30 pm, Monday through Friday Benefits",
     "benefits": "Not stated / not extracted",
     "workplace": "Not stated / not extracted",
-    "schedule": "Not stated / not extracted",
+    "schedule": "Weekdays advertised",
     "employer_support": "Not stated / not extracted",
-    "bilingual_signal": false,
-    "preference_score": 0,
-    "annual_base_min": null,
+    "bilingual_signal": true,
+    "preference_score": 5,
+    "annual_base_min": 55000.0,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "0ce7e8e6beca1308",
     "title": "Facilities Administrative Assistant",
@@ -47324,7 +47341,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47364,7 +47381,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -47404,7 +47421,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47444,7 +47461,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47455,22 +47472,20 @@
   {
     "category": "Scheduling and workforce",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
-      "Review experience/supervisory requirements carefully",
-      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Minimum 8–10 years of experience in project scheduling and controls, preferably in heavy civil, infrastructure, transit, tunnelling, or major construction projects. Experience in transit projects is a bonus Extensive hands-on experience with Primavera P6 in developing, updating, analyzing, and maintaining large, complex, integrated project schedules. Demonstrated experience managing resource-loaded and cost-loaded schedules, Earned Value Management (EVM). Experience preparing and presenting schedule reports and analyses to clients, consultants, and senior management. Advanced Microsoft Excel skills; experience with TILOS, Power BI, and other project controls/reporting tools is an asset.",
-    "benefits": "Advertised — confirm coverage",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
     "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 4,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches scheduling and workforce; advertised preferences are signals, not a qualification assessment",
     "id": "306851f3eb3d503e",
@@ -47484,7 +47499,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47523,7 +47538,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47535,21 +47550,21 @@
   {
     "category": "Administration",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
-      "Health/dental benefits require confirmation"
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
-    "salary": "CAD 95,000.00–103,000.00 / yearly",
-    "evidence": "Salary: 95,000-103,000+Bonus+Full Benefits on day one+ Pension Plan+ 4 Weeks of Vacation and Employee Perks!!! · Ensure a positive and professional experience for all internal and external stakeholders. · Experience working in a Consulting firm, Executive Search firm or a Professional Services firm or experience in a client facing administrative role is ideal.",
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
     "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 2,
-    "annual_base_min": 95000.0,
+    "preference_score": 0,
+    "annual_base_min": null,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "d8f9504ee2eca7b1",
     "title": "Project Coordinator and Executive Assistant",
@@ -47562,7 +47577,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47602,7 +47617,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47685,7 +47700,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47724,7 +47739,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47738,20 +47753,21 @@
   {
     "category": "Banking and insurance fallback",
     "tier": "Fallback",
-    "employment": "Not established",
+    "employment": "Temporary / contract / part-time — review",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Health/dental benefits require confirmation",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
-    "benefits": "Not stated / not extracted",
+    "evidence": "This integrated approach enables a more personalized client experience while giving team members exposure to a broad range of expertise, capabilities, and career paths. Develops rapport and instills confidence with the client to develop credibility and promote a positive client experience resulting in retaining long- term client relationships and delivers an exceptional client experience. Works collaboratively within the market, BMO partners and the community to build relationships and deliver the desired customer experience. Typically between 1 – 2 years of relevant experience and post-secondary degree in related field of study",
+    "benefits": "Advertised — confirm coverage",
     "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 3,
     "annual_base_min": null,
     "match_reason": "Title matches banking and insurance fallback; advertised preferences are signals, not a qualification assessment",
     "id": "f411e29e59602808",
@@ -47765,7 +47781,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47805,7 +47821,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47844,7 +47860,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -47855,21 +47871,23 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
       "French/bilingual signal: confirm spoken and written proficiency requirements",
-      "Health/dental benefits require confirmation",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Check mandatory versus optional weekends, evenings, shifts and overtime",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
-    "benefits": "Not stated / not extracted",
-    "workplace": "Not stated / not extracted",
-    "schedule": "Not stated / not extracted",
+    "evidence": "You are as unique as your background, experience and point of view. At Sun Life, we're driven by our Purpose: helping our Clients achieve lifetime financial security and live healthier lives. Location: hybrid The Sun Advantage team in Group Benefits Operations supports a block of business of approximately 20,000 clients. Experience in a customer service or call center environment Experience in a multitasking environment",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Hybrid advertised",
+    "schedule": "Weekend/shift signal — review",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": true,
-    "preference_score": 1,
+    "preference_score": 8,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "edc178df0be307bf",
@@ -47883,7 +47901,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47925,7 +47943,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-22T14:57:42-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -47965,7 +47983,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48046,7 +48064,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48089,7 +48107,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48169,7 +48187,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48207,7 +48225,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48249,7 +48267,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48289,7 +48307,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48329,7 +48347,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48340,21 +48358,23 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
+      "French/bilingual signal: confirm spoken and written proficiency requirements",
+      "Check required licences/certifications and whether training is provided",
       "Review experience/supervisory requirements carefully",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "Working with a team of Client Service Associates and reporting to the Director, Client Experience, you will assist the Institutional Client Managers in the administrative, client support and business development activities for Fiera's institutional clients. Bachelor’s degree in Business Administration or related field is ideal, however we will consider a mix of academic and relevant practical experience; Several years of progressive experience providing client service support to institutional clients within the financial services industry; Experience with custody and accounting reconciliations, including identifying and resolving breaks between custodial and accounting records,",
     "benefits": "Not stated / not extracted",
-    "workplace": "Not stated / not extracted",
+    "workplace": "Hybrid advertised",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
-    "bilingual_signal": false,
-    "preference_score": 0,
+    "bilingual_signal": true,
+    "preference_score": 5,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "33fbd9fe59b6ace8",
@@ -48368,7 +48388,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48379,21 +48399,23 @@
   },
   {
     "category": "Client services",
-    "tier": "Review",
-    "employment": "Not established",
+    "tier": "Fallback",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
+      "Confirm guaranteed base pay; commission cannot be assumed",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "$43,300 - $56,700 CAD Growth opportunities and skill development are defining features of the colleague experience at TD. Our compensation policies and practices have been designed to allow colleagues to progress through the salary range over time as they progress in their role. The base pay actually offered may vary based upon the candidate's skills and experience, job-related knowledge, geographic location, and other specific business and organizational needs. Are you admired for your attention to detail, exacting standards and willingness to help others deliver a legendary customer experience to our",
     "benefits": "Not stated / not extracted",
     "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 1,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "f5160d6f5dec82df",
@@ -48407,7 +48429,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48448,7 +48470,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48487,7 +48509,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48525,7 +48547,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48537,20 +48559,21 @@
   {
     "category": "Administration",
     "tier": "Review",
-    "employment": "Not established",
+    "employment": "Full-time/permanent advertised — confirm terms",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "",
+    "evidence": "Kensington delivers the world’s most personal travel experiences. They are what enables us to deliver remarkable experiences in over 120 countries worldwide, and across each of our businesses – Private Touring, Cruises, Villas, Yachts, Expeditions, Ultraluxe Land, Private Jets, and Air. Minimum of 3 years receptionist or administrative assistant experience Full-time, office-based position (2 Queen Street E, Toronto) with an assigned home floor and occasional coverage on other floors The expected base compensation range for this position is: $55,000. The actual compensation may vary depending on local market conditions, geography",
     "benefits": "Not stated / not extracted",
     "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 0,
+    "preference_score": 1,
     "annual_base_min": null,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "e81cb10453a342c3",
@@ -48564,7 +48587,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48605,7 +48628,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48643,7 +48666,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-23T14:38:27-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48684,7 +48707,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -48696,22 +48719,21 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
       "French/bilingual signal: confirm spoken and written proficiency requirements",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "The IFDS enterprise supports more than 17 million accounts with AUA of approximately CAD $4 trillion. IFDS Canada is a 50/50 joint ventures between Boston-based State Street Corporation, one of the world’s leading providers of financial services to institutional investors, and Connecticut-based SS&C Technologies, a global provider of investment and financial software-enabled services and software for the global financial services and healthcare industries. Come experience a community like no other at International Financial Data Services (IFDS). From ongoing training and development programs to experiences working with our global financial services",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "Hybrid advertised",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": true,
-    "preference_score": 5,
+    "preference_score": 1,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "3fefbf6c239190f6",
@@ -48725,7 +48747,48 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-24T14:35:46-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-24T14:35:46-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Review experience/supervisory requirements carefully",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "The successful candidate will be a highly organized, proactive and experienced Executive Assistant with exceptional professionalism, business maturity and discretion. 5+ years of experience providing executive-level administrative support, ideally supporting SVP or C-Suite executives within a large, complex or fast-paced organization. Proven experience managing demanding executive calendars, competing priorities and complex scheduling requirements. Experience with Adobe, Concur, PeopleSoft, Hyperion or SmartView is an asset. Experience coordinating executive meetings, leadership events, business reviews and strategic planning activities. Experience supporting budget administration, expense management and invoice processing.",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 4,
+    "annual_base_min": null,
+    "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
+    "id": "79e116dc3f69870d",
+    "title": "Executive Assistant",
+    "company": "Canadian Tire Corporation",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4506191830",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4506191830"
+    ],
+    "posted_date": "2026-12-24",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-24T14:35:46-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48753,46 +48816,6 @@
     "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
-    "id": "79e116dc3f69870d",
-    "title": "Executive Assistant",
-    "company": "Canadian Tire Corporation",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://www.linkedin.com/jobs/view/4506191830",
-    "urls": [
-      "https://www.linkedin.com/jobs/view/4506191830"
-    ],
-    "posted_date": "2026-12-24",
-    "posted_date_basis": "Source-reported; may be board-added date",
-    "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
-    "sources": [
-      "linkedin"
-    ],
-    "status": "Posting verified",
-    "last_verified": "2026-12-24T14:35:46-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-24T14:35:46-05:00"
-  },
-  {
-    "category": "Administration",
-    "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
-    "flags": [
-      "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
-      "Health/dental benefits require confirmation",
-      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
-    ],
-    "salary": "Not disclosed / not extracted",
-    "evidence": "Minimum of five years of progressively responsible administrative experience, preferably within a legal or professional services environment. $65,000 to $75,000. Pay range to be commensurate with experience. At Fasken, we believe in a diverse workplace made up of people with unique experiences and qualities.",
-    "benefits": "Not stated / not extracted",
-    "workplace": "Not stated / not extracted",
-    "schedule": "Not stated / not extracted",
-    "employer_support": "Not stated / not extracted",
-    "bilingual_signal": false,
-    "preference_score": 1,
-    "annual_base_min": null,
-    "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "fded20c3e7efbd09",
     "title": "Administrative Assistant",
     "company": "Fasken",
@@ -48804,7 +48827,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48855,22 +48878,20 @@
   {
     "category": "Administration",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
       "Health/dental benefits require confirmation",
-      "Check mandatory versus optional weekends, evenings, shifts and overtime",
-      "Annual range extracted from text; confirm currency and base versus total compensation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
-    "salary": "Advertised annual range: $60,480–$75,600 (confirm currency)",
-    "evidence": "Salary Range: $60,480.00 To $75,600.00 Annually The above Salary Range is our Hiring Range which is commensurate with experience Permanent Full-Time Hybrid Office-based, hybrid work environment.",
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "Hybrid advertised",
-    "schedule": "Weekend/shift signal — review",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 4,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "e43c7aa0bf90fd1b",
@@ -48884,7 +48905,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -48927,7 +48948,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -49005,7 +49026,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -49048,7 +49069,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -49087,7 +49108,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -49167,7 +49188,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49179,21 +49200,20 @@
   {
     "category": "Administration",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Dedicated exclusively to children and their families, The Hospital for Sick Children (SickKids) is one of the largest and most respected paediatric healthcare centres in the world. As innovators in child health, we lead and partner to improve the health of children through the integration of healthcare, leading-edge research and education. Our reputation would not have been built - nor could it be maintained - without the skills, knowledge and experience of the extraordinary people who come to work here every day. Healthier Children. Don't miss out on the opportunity",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "Hybrid advertised",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 4,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "49174c34cf7c31d8",
@@ -49207,7 +49227,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49247,7 +49267,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49286,7 +49306,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49326,7 +49346,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -49340,22 +49360,20 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
-      "Check mandatory versus optional weekends, evenings, shifts and overtime",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Full-Time $20.00/hour Training hours: Monday to Friday, Monday to Friday, 1:00 PM – 9:00 PM. The successful candidate will be responsible for handling incoming customer calls, addressing inquiries, providing accurate information, and delivering a positive customer experience. Deliver a professional and positive customer experience throughout every interaction.",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
     "workplace": "Not stated / not extracted",
-    "schedule": "Weekday pattern + extra-hours signal — review",
+    "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 1,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "9b18f2b27206768e",
@@ -49369,7 +49387,7 @@
     "posted_date": "2026-12-23",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-25T14:22:41-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49451,7 +49469,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49543,21 +49561,20 @@
   {
     "category": "Operations and training",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Dedicated exclusively to children and their families, The Hospital for Sick Children (SickKids) is one of the largest and most respected paediatric healthcare centres in the world. As innovators in child health, we lead and partner to improve the health of children through the integration of healthcare, leading-edge research and education. Our reputation would not have been built - nor could it be maintained - without the skills, knowledge and experience of the extraordinary people who come to work here every day. Healthier Children. Don't miss out on the opportunity",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "Hybrid advertised",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 4,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
     "id": "346d09623130372f",
@@ -49571,48 +49588,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
-    "sources": [
-      "linkedin"
-    ],
-    "status": "Posting verified",
-    "last_verified": "2026-12-26T13:13:18-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-26T13:13:18-05:00"
-  },
-  {
-    "category": "Operations and training",
-    "tier": "Fallback",
-    "employment": "Temporary / contract / part-time — review",
-    "flags": [
-      "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
-      "Review experience/supervisory requirements carefully",
-      "Health/dental benefits require confirmation",
-      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
-    ],
-    "salary": "Not disclosed / not extracted",
-    "evidence": "Dedicated exclusively to children and their families, The Hospital for Sick Children (SickKids) is one of the largest and most respected paediatric healthcare centres in the world. As innovators in child health, we lead and partner to improve the health of children through the integration of healthcare, leading-edge research and education. Our reputation would not have been built - nor could it be maintained - without the skills, knowledge and experience of the extraordinary people who come to work here every day. Healthier Children. Don't miss out on the opportunity",
-    "benefits": "Not stated / not extracted",
-    "workplace": "Hybrid advertised",
-    "schedule": "Not stated / not extracted",
-    "employer_support": "Not stated / not extracted",
-    "bilingual_signal": false,
-    "preference_score": 3,
-    "annual_base_min": null,
-    "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
-    "id": "4927ad6b69949924",
-    "title": "Program Coordinator",
-    "company": "The Hospital for Sick Children",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://www.linkedin.com/jobs/view/4506322273",
-    "urls": [
-      "https://www.linkedin.com/jobs/view/4506322273"
-    ],
-    "posted_date": "2026-12-24",
-    "posted_date_basis": "Source-reported; may be board-added date",
-    "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49640,6 +49616,46 @@
     "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
+    "id": "4927ad6b69949924",
+    "title": "Program Coordinator",
+    "company": "The Hospital for Sick Children",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4506322273",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4506322273"
+    ],
+    "posted_date": "2026-12-24",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-26T13:13:18-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-26T13:13:18-05:00"
+  },
+  {
+    "category": "Operations and training",
+    "tier": "Review",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "JHub is the exciting new UJA subsidiary agency at the forefront of creating exceptional and meaningful Jewish & Israel experiences. Minimum of two years of relevant professional experience in program administration, coordination, logistics, event management, or a related field, with demonstrated experience across several of the responsibilities outlined below. Excellent computer skills, including proficiency in Microsoft Office applications, particularly Excel and Word, and experience with database management. Previous experience coordinating the administrative and logistical components of Israel experience programs, educational delegations, international exchanges, or similar initiatives, including travel arrangements, accommodations,",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Hybrid advertised",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 4,
+    "annual_base_min": null,
+    "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
     "id": "d82f7ec7234f5455",
     "title": "Program Coordinator",
     "company": "UJA Federation of Greater Toronto",
@@ -49651,7 +49667,7 @@
     "posted_date": "2026-12-22",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49662,23 +49678,22 @@
   },
   {
     "category": "Operations and training",
-    "tier": "Priority",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "tier": "Review",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "French/bilingual signal: confirm spoken and written proficiency requirements",
-      "Check required licences/certifications and whether training is provided",
-      "Confirm benefit eligibility, coverage, employee contributions and waiting period"
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
-    "salary": "CAD 62,000.00–66,000.00 / yearly",
-    "evidence": "Location: Toronto, ON (Hybrid, 2 anchor days per month on-site, plus 1–2 rotating days) Salary: $62,000–$66,000 annually Employment Type: Permanent, Full-Time This is an exciting opportunity to join a purpose-driven regulatory organization that plays a vital role in protecting the public and maintaining professional standards in the healthcare sector. • Competitive salary of $62,000–$66,000 annually • Comprehensive employer-paid health benefits, including dental and dependent coverage",
-    "benefits": "Advertised — confirm coverage",
-    "workplace": "Hybrid advertised",
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
-    "bilingual_signal": true,
-    "preference_score": 9,
-    "annual_base_min": 62000.0,
+    "bilingual_signal": false,
+    "preference_score": 0,
+    "annual_base_min": null,
     "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
     "id": "7153fed46f3342e7",
     "title": "Program Coordinator",
@@ -49691,7 +49706,7 @@
     "posted_date": "2026-12-21",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49732,7 +49747,7 @@
     "posted_date": "2026-12-26",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "indeed"
     ],
@@ -49813,7 +49828,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-26T13:13:18-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49862,5 +49877,162 @@
     "last_verified": "2026-12-26T13:13:18-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-26T13:13:18-05:00"
+  },
+  {
+    "category": "Operations and training",
+    "tier": "Priority",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period"
+    ],
+    "salary": "CAD 62,000.00–68,000.00 / yearly",
+    "evidence": "We foster a collaborative, safety-minded, and welcoming workplace where newcomers can build lasting operational and customer-support skills alongside experienced utility professionals. No prior utility experience or only minimal experience is needed—we provide comprehensive hands-on onboarding, structured workflow training, and step-by-step mentorship. Experience:** No prior experience or little experience required; entry-level applicants, recent graduates, and career changers are encouraged to apply, with full on-the-job training provided. Competitive Compensation:** $62,000 – $68,000/year base salary with structured onboarding and clear room to grow. Comprehensive Benefits:** Extended health, dental, and vision coverage after probation,",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Hybrid advertised",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 8,
+    "annual_base_min": 62000.0,
+    "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
+    "id": "0e456b4a96d0e4e5",
+    "title": "Customer Service & Operations Coordinator",
+    "company": "Toronto Hydro",
+    "location": "Toronto, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=d794d09c9acb9a25",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=d794d09c9acb9a25"
+    ],
+    "posted_date": "2026-12-27",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-27T13:31:22-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-27T13:31:22-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Check driving requirements",
+      "Health/dental benefits require confirmation",
+      "Check mandatory versus optional weekends, evenings, shifts and overtime",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "CAD 22.00 / hourly",
+    "evidence": "Job Type:** Full-time, In-person As the first point of contact for our customers, you will play an integral role in delivering an exceptional customer experience and supporting the day-to-day operations of our repair facility. Minimum two years of administrative or customer service experience in a professional office environment. Previous experience in the automotive, collision repair, dealership or insurance industry is considered a strong asset. Competitive starting wage of $22.00 per hour, with additional compensation based on experience and qualifications. Consistent, full-time weekday hours.",
+    "benefits": "Not stated / not extracted",
+    "workplace": "In-person advertised",
+    "schedule": "Weekday pattern + extra-hours signal — review",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 3,
+    "annual_base_min": null,
+    "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
+    "id": "15855308f6040f2f",
+    "title": "Customer Service & Administrative Coordinator - Automotive",
+    "company": "PDR Hail Team",
+    "location": "North York, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=41b3293d5e7130ce",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=41b3293d5e7130ce"
+    ],
+    "posted_date": "2026-12-26",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-27T13:31:22-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-27T13:31:22-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Not established",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 0,
+    "annual_base_min": null,
+    "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
+    "id": "e5983cce7b027f85",
+    "title": "Client Services Coordinator",
+    "company": "NextPlay Business Services",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4505513021",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4505513021"
+    ],
+    "posted_date": "2026-12-26",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-27T13:31:22-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-27T13:31:22-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-27T13:31:22-05:00"
+  },
+  {
+    "category": "Banking and insurance fallback",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / part-time — review",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period"
+    ],
+    "salary": "CAD 35,500.00–55,000.00 / yearly",
+    "evidence": "Works collaboratively within the branch and through various channels with BMO partners to deliver the desired customer experience and achieve overall business objectives. Contributes to meeting branch business results and the customer experience. Takes the initiative to find creative approaches that make each customer’s experience feel personal. Looks for ways to contribute to the ongoing improvement of the overall customer experience. Contributes to business results and the overall experience delivered. No prior experience necessary; post-secondary degree or certification in related field of study is desirable.",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 3,
+    "annual_base_min": 35500.0,
+    "match_reason": "Title matches banking and insurance fallback; advertised preferences are signals, not a qualification assessment",
+    "id": "3c9a070fd8ea1802",
+    "title": "Customer Service Representative",
+    "company": "BMO Financial Group",
+    "location": "Toronto, ON, Canada",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Customer-Service-Representative_R260034431",
+    "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Customer-Service-Representative_R260034431",
+      "https://ca.indeed.com/viewjob?jk=c5f674528de7d204"
+    ],
+    "posted_date": "2026-12-24",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-27T13:31:22-05:00",
+    "last_seen": "2026-12-27T13:31:22-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
+    "last_checked": "2026-12-27T13:31:22-05:00"
   }
 ]
