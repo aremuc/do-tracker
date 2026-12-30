@@ -4709,10 +4709,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-11-01T13:27:57-05:00",
     "verification_note": "Posting URL returned 404",
-    "last_checked": "2026-12-04T16:31:21-05:00",
+    "last_checked": "2026-12-30T18:33:12-05:00",
     "missing_since": "2026-12-04"
   },
   {
@@ -5128,9 +5128,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -5290,12 +5290,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-10-24T16:09:31-04:00",
     "deadline": "2027-02-21",
     "employer_posted_date": "2026-09-25",
     "verification_note": "HTTP 401",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -5544,10 +5544,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-10-24T16:09:31-04:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4480729498 (Caused by ResponseError('too m",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -6897,12 +6897,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-10-24T16:09:31-04:00",
     "deadline": null,
     "employer_posted_date": "2026-10-22",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -7109,10 +7109,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-15T14:24:42-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4476677185 (Caused by ResponseError('too m",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -11982,14 +11982,14 @@
     "urls": [
       "https://www.linkedin.com/jobs/view/4483214715"
     ],
-    "posted_date": "2026-12-09",
+    "posted_date": "2026-12-30",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-26T15:25:11-04:00",
-    "last_seen": "2026-12-16T01:39:46-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-20T12:51:09-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-20T12:51:09-05:00"
@@ -12236,7 +12236,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -12432,7 +12432,7 @@
     "posted_date": "2026-12-25",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-10-27T14:46:30-04:00",
-    "last_seen": "2026-12-28T18:26:14-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -12523,7 +12523,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -13670,7 +13670,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-27T17:07:38-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4465259139 (Caused by ResponseError('too m",
     "last_checked": "2026-12-23T14:38:27-05:00"
@@ -15541,7 +15541,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-30T22:59:04-05:00",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-27T13:31:22-05:00"
@@ -16173,7 +16173,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-14T13:46:22-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4484585207 (Caused by ResponseError('too m",
     "last_checked": "2026-12-29T15:51:56-05:00",
@@ -16255,7 +16255,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Unavailable or blocked page",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -16295,7 +16295,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-14T13:46:22-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4485224400 (Caused by ResponseError('too m",
     "last_checked": "2026-12-29T15:51:56-05:00",
@@ -16377,7 +16377,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-03T10:57:11-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4485113725 (Caused by ResponseError('too m",
     "last_checked": "2026-12-29T15:51:56-05:00"
@@ -16457,7 +16457,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -16542,7 +16542,7 @@
     "last_verified": "2026-10-31T13:50:19-04:00",
     "deadline": "2026-12-02",
     "employer_posted_date": "2026-10-30",
-    "verification_note": "Posting URL returned 404",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-29T15:51:56-05:00",
     "missing_since": "2026-12-29"
   },
@@ -16740,7 +16740,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-14T13:46:22-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-29T15:51:56-05:00",
@@ -16781,7 +16781,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-10-31T13:50:19-04:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4485624938 (Caused by ResponseError('too m",
     "last_checked": "2026-12-29T15:51:56-05:00",
@@ -16827,7 +16827,7 @@
     "last_verified": "2026-11-14T13:46:22-05:00",
     "deadline": "2026-11-22",
     "employer_posted_date": "2026-11-12",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Client-Se",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
   {
@@ -16869,7 +16869,7 @@
     "last_verified": "2026-10-31T13:50:19-04:00",
     "deadline": "2026-11-11",
     "employer_posted_date": "2026-10-30",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Client-Se",
+    "verification_note": "Previously observed employer deadline has passed",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
   {
@@ -26338,7 +26338,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-29T15:51:56-05:00",
     "deadline": null,
     "employer_posted_date": "2026-11-13",
@@ -26376,7 +26376,7 @@
     "posted_date": "2026-12-27",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-14T13:46:22-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -26540,7 +26540,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-14T13:46:22-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-29T15:51:56-05:00",
@@ -26583,7 +26583,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-11-14T13:46:22-05:00",
     "deadline": null,
     "employer_posted_date": "2026-11-13",
@@ -26626,9 +26626,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -26665,10 +26665,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-04T16:31:21-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4488994626 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -26709,7 +26709,7 @@
     ],
     "status": "Closed",
     "verification_note": "Explicit closure message on posting page",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -26747,12 +26747,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-12-04T16:31:21-05:00",
     "deadline": null,
     "employer_posted_date": "2026-11-13",
-    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Explicit closure message on posting page",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -26794,8 +26794,8 @@
     "last_verified": "2026-11-14T13:46:22-05:00",
     "deadline": "2026-11-27",
     "employer_posted_date": "2026-11-13",
-    "verification_note": "Previously observed employer deadline has passed",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/TD_Bank_Careers/job/East-York-Ontario/",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Administration",
@@ -26836,8 +26836,8 @@
     "last_verified": "2026-11-14T13:46:22-05:00",
     "deadline": "2026-11-25",
     "employer_posted_date": "2026-11-13",
-    "verification_note": "Previously observed employer deadline has passed",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/TD_Bank_Careers/job/Toronto-Ontario/Ex",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -26874,10 +26874,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-14T13:46:22-05:00",
-    "verification_note": "Posting URL returned 404",
-    "last_checked": "2026-12-04T16:31:21-05:00",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4488981478 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00",
     "missing_since": "2026-12-04"
   },
   {
@@ -26915,10 +26915,11 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-04T16:31:21-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Posting URL returned 404",
+    "last_checked": "2026-12-30T18:33:12-05:00",
+    "missing_since": "2026-12-30"
   },
   {
     "category": "Banking and insurance fallback",
@@ -26956,10 +26957,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-11-14T13:46:22-05:00",
-    "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4490788996 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -29003,7 +29004,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-13T00:17:09-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-13T00:17:09-05:00"
@@ -34638,22 +34639,21 @@
   {
     "category": "Administration",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
-      "Check mandatory versus optional weekends, evenings, shifts and overtime"
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
-    "salary": "CAD 55,000.00–60,000.00 / yearly",
-    "evidence": "Job Type: Full-Time (40 hours per week) Working Days/Hours: Monday to Friday + Salary Range: 55-60k CAD Benefit: No Previous experience in office administration, reception or project coordination.",
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "In-person advertised",
-    "schedule": "Weekday pattern + extra-hours signal — review",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": false,
-    "preference_score": 4,
-    "annual_base_min": 55000.0,
+    "preference_score": 0,
+    "annual_base_min": null,
     "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
     "id": "77dfb39b85641752",
     "title": "Office Administrator",
@@ -34666,7 +34666,7 @@
     "posted_date": "2026-12-27",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-11-30T22:59:04-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -36037,7 +36037,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -36078,7 +36078,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-29T15:51:56-05:00",
     "missing_since": "2026-12-29"
@@ -36159,7 +36159,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-02T06:52:51-05:00",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4496256865 (Caused by ResponseError('too m",
     "last_checked": "2026-12-29T15:51:56-05:00"
@@ -36198,7 +36198,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -36236,7 +36236,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-03T10:57:11-05:00",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-29T15:51:56-05:00",
@@ -36326,7 +36326,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-03T10:57:11-05:00",
     "deadline": "2027-12-02",
     "employer_posted_date": "2026-12-02",
@@ -36369,7 +36369,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Posting URL returned 404",
     "last_checked": "2026-12-29T15:51:56-05:00",
     "missing_since": "2026-12-29"
@@ -36408,7 +36408,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -36448,7 +36448,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-29T15:51:56-05:00"
   },
@@ -36487,7 +36487,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-29T15:51:56-05:00",
     "deadline": null,
     "employer_posted_date": "2026-12-02",
@@ -36528,10 +36528,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-03T10:57:11-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4497833555 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Operations and training",
@@ -36568,10 +36568,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-03T10:57:11-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4495110018 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Administration",
@@ -36608,9 +36608,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "HTTP 401",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Operations and training",
@@ -36649,9 +36649,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -36690,9 +36690,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -36728,10 +36728,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-03T10:57:11-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -36767,10 +36767,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-03T10:57:11-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4496934157 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -36807,9 +36807,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "verification_note": "Request failed: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/TD_Bank_Careers/job/Toronto-Ontario/FP",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "status": "Unverified",
+    "verification_note": "Could not confirm a matching live posting and application route",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Banking and insurance fallback",
@@ -36846,9 +36846,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Administration",
@@ -36885,10 +36885,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-03T10:57:11-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4495428203 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Administration",
@@ -36925,10 +36925,10 @@
     "sources": [
       "University of Toronto"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-12-03T10:57:11-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "verification_note": "Explicit closure message on posting page",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Operations and training",
@@ -36967,10 +36967,10 @@
       "University of Toronto",
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Closed",
     "last_verified": "2026-12-03T10:57:11-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-03T10:57:11-05:00"
+    "verification_note": "Explicit closure message on posting page",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Client services",
@@ -37008,10 +37008,10 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-04T16:31:21-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Administration",
@@ -37048,10 +37048,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-04T16:31:21-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -37087,9 +37087,9 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4498291240 (Caused by ResponseError('too m",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -37126,10 +37126,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-04T16:31:21-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4495428493 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -37166,10 +37166,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "last_verified": "2026-12-04T16:31:21-05:00",
-    "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4497827807 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Operations and training",
@@ -37208,9 +37208,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Operations and training",
@@ -37248,12 +37248,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-04T16:31:21-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "deadline": null,
-    "employer_posted_date": "2026-12-03",
+    "employer_posted_date": "2026-12-23",
     "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -37290,10 +37290,10 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-04T16:31:21-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -37330,12 +37330,12 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-04T16:31:21-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "deadline": "2027-03-03",
     "employer_posted_date": "2026-12-03",
-    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -37371,10 +37371,10 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Stale — recheck",
-    "last_verified": "2026-12-04T16:31:21-05:00",
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Administration",
@@ -37411,9 +37411,9 @@
     "sources": [
       "indeed"
     ],
-    "status": "Stale — recheck",
+    "status": "Unverified",
     "verification_note": "Could not confirm a matching live posting and application route",
-    "last_checked": "2026-12-04T16:31:21-05:00"
+    "last_checked": "2026-12-30T18:33:12-05:00"
   },
   {
     "category": "Scheduling and workforce",
@@ -38326,7 +38326,7 @@
     "posted_date": "2026-12-25",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-05T16:21:11-05:00",
-    "last_seen": "2026-12-28T18:26:14-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -38523,7 +38523,7 @@
     "posted_date": "2026-12-25",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-05T16:21:11-05:00",
-    "last_seen": "2026-12-28T18:26:14-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -39049,22 +39049,20 @@
   {
     "category": "Operations and training",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
-      "French/bilingual signal: confirm spoken and written proficiency requirements",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Proven command, usage and application of Excel for business analysis, (Python would be a benefit) 1-3+ years of experience in logistics, supply chain, and sourcing, preferably in commodity handling and fleet management.",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "In-person advertised",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
-    "bilingual_signal": true,
-    "preference_score": 4,
+    "bilingual_signal": false,
+    "preference_score": 0,
     "annual_base_min": null,
     "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
     "id": "aea309bec214ae44",
@@ -39078,7 +39076,7 @@
     "posted_date": "2026-12-25",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-07T22:03:27-05:00",
-    "last_seen": "2026-12-28T18:26:14-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -39483,23 +39481,22 @@
   },
   {
     "category": "Client services",
-    "tier": "Priority",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "tier": "Review",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
       "French/bilingual signal: confirm spoken and written proficiency requirements",
-      "Check required licences/certifications and whether training is provided",
-      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "Health and wellness resources and programs, including $5,000 in mental health practitioner coverage. $5,000 in tuition subsidies for job-related courses, every year. A hybrid environment, with at least three days in the office built for working together. Minimum 1 year of work experience in Customer Service (preferably financial and/or call center environments). The final compensation package will be commensurate with the successful candidate's experience, skills, and geographic location (Canada). It includes a comprehensive benefits plan and a competitive incentive (bonus) program for Full-Time Permanent roles.",
-    "benefits": "Advertised — confirm coverage",
-    "workplace": "Hybrid advertised",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": true,
-    "preference_score": 8,
+    "preference_score": 1,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "46c87459ac63f240",
@@ -39513,7 +39510,7 @@
     "posted_date": "2026-12-29",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-07T22:03:27-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -39833,7 +39830,7 @@
     "sources": [
       "University of Toronto"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-07T22:03:27-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-07T22:03:27-05:00"
@@ -40733,7 +40730,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4499600979 (Caused by ResponseError('too m",
     "last_checked": "2026-12-09T23:19:00-05:00"
   },
@@ -40773,7 +40770,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-09T23:19:00-05:00"
   },
@@ -41007,7 +41004,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Personal-",
     "last_checked": "2026-12-09T23:19:00-05:00"
   },
@@ -41203,7 +41200,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-09T23:19:00-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-09T23:19:00-05:00"
@@ -41402,7 +41399,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-11T01:41:00-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-11T01:41:00-05:00"
@@ -41523,7 +41520,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 401",
     "last_checked": "2026-12-11T01:41:00-05:00"
   },
@@ -41600,7 +41597,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4500455196 (Caused by ResponseError('too m",
     "last_checked": "2026-12-11T01:41:00-05:00"
   },
@@ -41718,7 +41715,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "HTTP 403",
     "last_checked": "2026-12-11T01:41:00-05:00"
   },
@@ -41849,7 +41846,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-12T01:37:42-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-12T01:37:42-05:00"
@@ -41889,7 +41886,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-12T01:37:42-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-12T01:37:42-05:00"
@@ -42094,7 +42091,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-12T01:37:42-05:00"
   },
@@ -42210,7 +42207,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4499739926 (Caused by ResponseError('too m",
     "last_checked": "2026-12-12T01:37:42-05:00"
   },
@@ -42249,7 +42246,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-12T01:37:42-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-12T01:37:42-05:00"
@@ -42404,7 +42401,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-12T01:37:42-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-12T01:37:42-05:00"
@@ -42484,7 +42481,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
     "last_checked": "2026-12-12T01:37:42-05:00"
   },
@@ -42525,7 +42522,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-12T01:37:42-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-12T01:37:42-05:00"
@@ -42998,7 +42995,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4500491223 (Caused by ResponseError('too m",
     "last_checked": "2026-12-13T23:27:41-05:00"
   },
@@ -43244,7 +43241,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-15T05:53:29-05:00"
   },
@@ -43881,7 +43878,7 @@
     "sources": [
       "indeed"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Could not confirm a matching live posting and application route",
     "last_checked": "2026-12-16T01:39:46-05:00"
   },
@@ -44000,7 +43997,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-16T01:39:46-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-16T01:39:46-05:00"
@@ -44196,7 +44193,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4499765416 (Caused by ResponseError('too m",
     "last_checked": "2026-12-16T01:39:46-05:00"
   },
@@ -44234,7 +44231,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-16T01:39:46-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-16T01:39:46-05:00"
@@ -44309,7 +44306,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T01:39:46-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -44430,7 +44427,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-16T16:51:25-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-16T16:51:25-05:00"
@@ -44587,7 +44584,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Posting verified",
+    "status": "Stale — recheck",
     "last_verified": "2026-12-16T16:51:25-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-16T16:51:25-05:00"
@@ -44785,7 +44782,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4502772791 (Caused by ResponseError('too m",
     "last_checked": "2026-12-16T16:51:25-05:00"
   },
@@ -44824,7 +44821,7 @@
     "sources": [
       "linkedin"
     ],
-    "status": "Unverified",
+    "status": "Stale — recheck",
     "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4501540886 (Caused by ResponseError('too m",
     "last_checked": "2026-12-16T16:51:25-05:00"
   },
@@ -44983,7 +44980,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T16:51:25-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -45024,7 +45021,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-16T16:51:25-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -47389,7 +47386,7 @@
     "posted_date": null,
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-21T16:44:05-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "University of Toronto"
     ],
@@ -48723,22 +48720,21 @@
   {
     "category": "Client services",
     "tier": "Review",
-    "employment": "Full-time/permanent advertised — confirm terms",
+    "employment": "Not established",
     "flags": [
       "Confirm experience, software skills and language requirements before applying",
       "French/bilingual signal: confirm spoken and written proficiency requirements",
-      "Check required licences/certifications and whether training is provided",
       "Health/dental benefits require confirmation",
       "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
     ],
     "salary": "Not disclosed / not extracted",
-    "evidence": "The IFDS enterprise supports more than 17 million accounts with AUA of approximately CAD $4 trillion. IFDS Canada is a 50/50 joint ventures between Boston-based State Street Corporation, one of the world’s leading providers of financial services to institutional investors, and Connecticut-based SS&C Technologies, a global provider of investment and financial software-enabled services and software for the global financial services and healthcare industries. Come experience a community like no other at International Financial Data Services (IFDS). From ongoing training and development programs to experiences working with our global financial services",
+    "evidence": "",
     "benefits": "Not stated / not extracted",
-    "workplace": "Hybrid advertised",
+    "workplace": "Not stated / not extracted",
     "schedule": "Not stated / not extracted",
     "employer_support": "Not stated / not extracted",
     "bilingual_signal": true,
-    "preference_score": 5,
+    "preference_score": 1,
     "annual_base_min": null,
     "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
     "id": "3fefbf6c239190f6",
@@ -48752,7 +48748,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "linkedin"
     ],
@@ -49073,7 +49069,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-24T14:35:46-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -49350,7 +49346,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-25T14:22:41-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -49753,7 +49749,7 @@
     "posted_date": "2026-12-26",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-26T13:13:18-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -49955,7 +49951,7 @@
     "posted_date": "2026-12-26",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-27T13:31:22-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -50113,7 +50109,7 @@
     "posted_date": "2026-12-24",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-28T18:26:14-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -50269,7 +50265,7 @@
     "posted_date": "2026-12-29",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-29T15:51:56-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -50309,7 +50305,7 @@
     "posted_date": "2026-12-29",
     "posted_date_basis": "Source-reported; may be board-added date",
     "first_seen": "2026-12-29T15:51:56-05:00",
-    "last_seen": "2026-12-29T15:51:56-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
     "sources": [
       "indeed"
     ],
@@ -50597,5 +50593,286 @@
     "last_verified": "2026-12-29T15:51:56-05:00",
     "verification_note": "Matching title, substantive description and Apply control",
     "last_checked": "2026-12-29T15:51:56-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Not established",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "French/bilingual signal: confirm spoken and written proficiency requirements",
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": true,
+    "preference_score": 1,
+    "annual_base_min": null,
+    "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
+    "id": "a7ff95d9a680cd4d",
+    "title": "Client Services Representative, Broking Operations (Bilingual)",
+    "company": "Purves Redmond Limited",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4506566589",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4506566589"
+    ],
+    "posted_date": "2026-12-30",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4506566589 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
+  },
+  {
+    "category": "Administration",
+    "tier": "Review",
+    "employment": "Not established",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 0,
+    "annual_base_min": null,
+    "match_reason": "Title matches administration; advertised preferences are signals, not a qualification assessment",
+    "id": "668e301a161ee171",
+    "title": "Receptionist",
+    "company": "Equifax",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4498664593",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4498664593"
+    ],
+    "posted_date": "2026-12-29",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-30T18:33:12-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "French/bilingual signal: confirm spoken and written proficiency requirements",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "CAD 22.14–27.89 / hourly",
+    "evidence": "Minimum 1 year customer service experience Experience with heavy inbound, outbound and transferring calls Experience with proofreading and editing documents Benefits Cintas provides extended health care coverage for many services not covered by the Provincial Health Care System. A reasonable estimate of base salary for this role ranges between CA$22.14 - CA$27.89 per hour.",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": true,
+    "preference_score": 5,
+    "annual_base_min": null,
+    "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
+    "id": "7c11fe83c81c4c84",
+    "title": "Customer Service Representative - Bilingual in French",
+    "company": "Cintas",
+    "location": "Toronto, ON, Canada",
+    "url": "https://careers.cintas.com/job/Toronto-Customer-Service-Representative-Bilingual-in-French-ON-M6S-2S2/1461849200",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=d4ca2be6804838d4",
+      "https://careers.cintas.com/job/Toronto-Customer-Service-Representative-Bilingual-in-French-ON-M6S-2S2/1461849200"
+    ],
+    "posted_date": "2026-12-30",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
+    "verification_note": "Matching title, substantive description and Apply control",
+    "last_checked": "2026-12-30T18:33:12-05:00"
+  },
+  {
+    "category": "Operations and training",
+    "tier": "Review",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "CAD 29.87 / hourly",
+    "evidence": "Employment Type:** Short-term contract, full-time Salary:** $29.87 per hour The Alzheimer Day Program Worker will be required to work Monday to Friday from 8:30 AM to 4:30 PM. Observe and report changes in clients’ physical, emotional, mental health and/or cognitive functioning. 2-3 years experience working with seniors who are frail and or individuals with Alzheimers Disease or other cognitive impairments. Knowledge and experience in providing social and recreational programming for seniors and adults with disabilities.",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Weekdays advertised",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 3,
+    "annual_base_min": null,
+    "match_reason": "Title matches operations and training; advertised preferences are signals, not a qualification assessment",
+    "id": "cc2678616b7af307",
+    "title": "Alzheimer Day Program Coordinator, FT",
+    "company": "Dixon Hall",
+    "location": "Toronto, ON, Canada",
+    "url": "https://dixonhall.applytojob.com/apply/kSt5uR3eOp/Alzheimer-Day-Program-Coordinator-FT?~=",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=61ee8ee0d3179521",
+      "https://dixonhall.applytojob.com/apply/kSt5uR3eOp/Alzheimer-Day-Program-Coordinator-FT?~="
+    ],
+    "posted_date": "2026-12-30",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Posting verified",
+    "last_verified": "2026-12-30T18:33:12-05:00",
+    "deadline": "2027-03-29",
+    "employer_posted_date": "2026-12-29",
+    "verification_note": "Matching JobPosting structured data; availability still subject to employer changes",
+    "last_checked": "2026-12-30T18:33:12-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Full-time/permanent advertised — confirm terms",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Check driving requirements",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period",
+      "Check mandatory versus optional weekends, evenings, shifts and overtime"
+    ],
+    "salary": "CAD 45,000.00–51,000.00 / yearly",
+    "evidence": "Provide need-specific support to clients facing vulnerability or crisis, including neglect, abuse, mental health and crisis; Make referrals to other community resources such as recreational and social programs, support groups, and health and wellness programs; Maintain collaborative focus and inter-professional relationships with other health care professionals and key partners, including active participation on interdisciplinary teams both internally and externally; Job Specifications:** (Minimum Knowledge/Education, Experience, Skills and Abilities normally required for competent performance in the job) Familiarity with RAI-CHA assessments, IAR as well as Health Links initiatives; Minimum of two years’",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "In-person advertised",
+    "schedule": "Weekday pattern + extra-hours signal — review",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 7,
+    "annual_base_min": 45000.0,
+    "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
+    "id": "54de3f45f6e7dbeb",
+    "title": "Client Care Coordinator",
+    "company": "TransCare Community Support Services",
+    "location": "Scarborough, ON, Canada",
+    "url": "https://ca.indeed.com/viewjob?jk=01ca3e176d19f902",
+    "urls": [
+      "https://ca.indeed.com/viewjob?jk=01ca3e176d19f902"
+    ],
+    "posted_date": "2026-12-30",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "HTTP 401",
+    "last_checked": "2026-12-30T18:33:12-05:00"
+  },
+  {
+    "category": "Banking and insurance fallback",
+    "tier": "Fallback",
+    "employment": "Temporary / contract / part-time — review",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "Check required licences/certifications and whether training is provided",
+      "Confirm benefit eligibility, coverage, employee contributions and waiting period"
+    ],
+    "salary": "CAD 35,500.00–55,000.00 / yearly",
+    "evidence": "Works collaboratively within the branch and through various channels with BMO partners to deliver the desired customer experience and achieve overall business objectives. Contributes to meeting branch business results and the customer experience. Takes the initiative to find creative approaches that make each customer’s experience feel personal. Looks for ways to contribute to the ongoing improvement of the overall customer experience. Contributes to business results and the overall experience delivered. No prior experience necessary; post-secondary degree or certification in related field of study is desirable.",
+    "benefits": "Advertised — confirm coverage",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": false,
+    "preference_score": 3,
+    "annual_base_min": 35500.0,
+    "match_reason": "Title matches banking and insurance fallback; advertised preferences are signals, not a qualification assessment",
+    "id": "6d3cd77c5e50a976",
+    "title": "Customer service representative",
+    "company": "BMO Financial Group",
+    "location": "Toronto, ON, Canada",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Customer-service-representative_R260035067",
+    "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Customer-service-representative_R260035067",
+      "https://ca.indeed.com/viewjob?jk=46f13f8e82ed649d"
+    ],
+    "posted_date": "2026-12-29",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "indeed"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /en-US/External/job/Toronto-ON-CAN/Customer-",
+    "last_checked": "2026-12-30T18:33:12-05:00"
+  },
+  {
+    "category": "Client services",
+    "tier": "Review",
+    "employment": "Not established",
+    "flags": [
+      "Confirm experience, software skills and language requirements before applying",
+      "French/bilingual signal: confirm spoken and written proficiency requirements",
+      "Health/dental benefits require confirmation",
+      "Annual base pay unknown; hourly rates are not annualized without confirmed hours"
+    ],
+    "salary": "Not disclosed / not extracted",
+    "evidence": "",
+    "benefits": "Not stated / not extracted",
+    "workplace": "Not stated / not extracted",
+    "schedule": "Not stated / not extracted",
+    "employer_support": "Not stated / not extracted",
+    "bilingual_signal": true,
+    "preference_score": 1,
+    "annual_base_min": null,
+    "match_reason": "Title matches client services; advertised preferences are signals, not a qualification assessment",
+    "id": "97332fd0c1d1408a",
+    "title": "Customer Service Representative - Bilingual in French",
+    "company": "Cintas Canada",
+    "location": "Toronto, Ontario, Canada",
+    "url": "https://www.linkedin.com/jobs/view/4507392306",
+    "urls": [
+      "https://www.linkedin.com/jobs/view/4507392306"
+    ],
+    "posted_date": "2026-12-30",
+    "posted_date_basis": "Source-reported; may be board-added date",
+    "first_seen": "2026-12-30T18:33:12-05:00",
+    "last_seen": "2026-12-30T18:33:12-05:00",
+    "sources": [
+      "linkedin"
+    ],
+    "status": "Unverified",
+    "verification_note": "Request failed: HTTPSConnectionPool(host='www.linkedin.com', port=443): Max retries exceeded with url: /jobs/view/4507392306 (Caused by ResponseError('too m",
+    "last_checked": "2026-12-30T18:33:12-05:00"
   }
 ]
